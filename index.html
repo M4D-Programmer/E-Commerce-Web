@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>My E-Commerce Site — Books</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="ecb-header">
+        <div class="ecb-container ecb-header-row">
+            <h1 class="ecb-logo">My Bookshop</h1>
+            <nav class="ecb-nav">
+                <ul>
+                    <li><a href="#books">Books</a></li>
+                    <li><a href="#about">About</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="ecb-hero">
+        <div class="ecb-container ecb-hero-inner">
+            <h2 class="ecb-hero-title">Curated books — handpicked for great reads</h2>
+            <p class="ecb-hero-sub">Discover new favorites across fiction, non-fiction and more.</p>
+        </div>
+    </section>
+
+    <main class="ecb-main">
+        <div class="ecb-container">
+            <section id="books" class="ecb-products">
+                <h3 class="ecb-section-title">Featured Books</h3>
+                <div class="ecb-grid" aria-live="polite">
+                    <!-- Cards will be generated dynamically from books.json -->
+                </div>
+            </section>
+        </div>
+    </main>
+    <body>
+        <br>
+    <div class="ecb-container">
+        <section id="about" class="ecb-about">
+            <h3 class="ecb-section-title">About</h3>
+            <p class="ecb-muted">A clean, simple showcase for books with a calm blue theme and responsive layout.</p>
+        </section>
+    </div>
+    </body>
+    <footer class="ecb-footer">
+        <div class="ecb-container ecb-footer-inner">
+            <p>&copy; 2026 My Bookshop</p>
+            <p class="ecb-muted">Designed with a dark-to-light blue gradient.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Build one `.ecb-card` per book from books.json (supports array or object)
+        async function renderBooks() {
+            try {
+                const res = await fetch('books.json');
+                if (!res.ok) throw new Error('Failed to load books.json');
+                let books = await res.json();
+
+                // Normalize to array: allow either {title: {...}} or [ {...}, ... ]
+                if (!Array.isArray(books)) {
+                    if (books && typeof books === 'object') books = Object.values(books);
+                    else books = [];
+                }
+
+                const grid = document.querySelector('.ecb-grid');
+                grid.innerHTML = ''; // clear any fallback
+
+                books.forEach(book => {
+                    const id = book.title || book.id || `book-${Math.random().toString(36).slice(2,8)}`;
+
+                    const article = document.createElement('article');
+                    article.className = 'ecb-card';
+                    article.dataset.id = id;
+
+                    const link = document.createElement('a');
+                    link.className = 'ecb-card-link';
+                    link.href = book.url || '#';
+                    link.target = '_blank';
+
+                    const img = document.createElement('img');
+                    img.className = 'ecb-cover';
+                    img.src = book.image || `https://picsum.photos/seed/${encodeURIComponent(id)}/400/560`;
+                    img.alt = `Cover: ${book.title || 'Book'}`;
+                    link.appendChild(img);
+
+                    const body = document.createElement('div');
+                    body.className = 'ecb-card-body';
+
+                    const titleEl = document.createElement('h4');
+                    titleEl.className = 'ecb-title';
+                    titleEl.textContent = book.title || '';
+
+                    const authorEl = document.createElement('p');
+                    authorEl.className = 'ecb-author';
+                    authorEl.textContent = book.author ? `by ${book.author}` : '';
+
+                    const meta = document.createElement('div');
+                    meta.className = 'ecb-meta';
+
+                    const priceEl = document.createElement('span');
+                    priceEl.className = 'ecb-price';
+                    if (typeof book.price === 'number') priceEl.textContent = `$${book.price.toFixed(2)}`;
+                    else priceEl.textContent = book.price || '';
+                    meta.appendChild(priceEl);
+
+                    if (book.badge) {
+                        const badgeEl = document.createElement('span');
+                        if (book.badge === 'New') badgeEl.className = 'ecb-badge ecb-new';
+                        else badgeEl.className = 'ecb-badge';
+                        badgeEl.textContent = book.badge;
+                        meta.appendChild(badgeEl);
+                    }
+
+                    body.appendChild(titleEl);
+                    body.appendChild(authorEl);
+                    body.appendChild(meta);
+
+                    article.appendChild(link);
+                    article.appendChild(body);
+
+                    grid.appendChild(article);
+                });
+            } catch (err) {
+                console.error('books.json load error:', err);
+            }
+        }
+
+        // Run renderer on load
+        renderBooks();
+    </script>
+<!--
+                        <a id="ecb-card-link" href="#">
+                        <img id="ecb-cover" class="ecb-cover" src="" alt="Cover: Book Title">
+                        </a>
+                        <div id="ecb-card-body" class="ecb-card-body">
+                            <h4 id="ecb-title" class="ecb-title"></h4>
+                            <p id="ecb-author" class="ecb-author"></p>
+                            <div class="ecb-meta">
+                                <span id="ecb-price" class="ecb-price"></span>
+                                <span id="ecb-badge" class="ecb-badge"></span>
+                            </div>
+                            -->
+
+</body>
+</html>

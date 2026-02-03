@@ -1,0 +1,199 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root{
+    --ecb-blue-900: #02122b;
+    --ecb-blue-800: #062a56;
+    --ecb-blue-600: #0a66d1;
+    --ecb-blue-400: #5fb0ff;
+    --ecb-accent: #00e0ff;
+    --ecb-bg-card: rgba(255,255,255,0.03);
+    --ecb-text: #eaf6ff;
+
+    --ecb-muted: #bcd9ff;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+}
+
+html,body{
+    height: 100%;
+}
+
+body{
+    color: var(--ecb-text);
+    background: linear-gradient(180deg, var(--ecb-blue-900) 0%, var(--ecb-blue-800) 40%, var(--ecb-blue-600) 100%);
+    -webkit-font-smoothing:antialiased;
+    -moz-osx-font-smoothing:grayscale;
+}
+
+.ecb-container{
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 1.25rem;
+}
+
+/* Header */
+.ecb-header{
+    padding: 1rem 0;
+}
+.ecb-header-row{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+.ecb-logo{
+    font-size:1.25rem;
+    letter-spacing:0.6px;
+    color:var(--ecb-accent);
+}
+.ecb-nav ul{
+    display:flex;
+    gap:1rem;
+    list-style:none
+}
+.ecb-nav a{
+    color:var(--ecb-muted);
+    text-decoration:none;
+    font-weight:500
+}
+.ecb-nav a:hover{color:var(--ecb-blue-400)}
+
+/* Hero */
+.ecb-hero{padding:2.25rem 0 1.5rem}
+.ecb-hero-title{
+    font-size:1.75rem;
+    margin-bottom:.25rem
+}
+.ecb-hero-sub{
+    color:var(--ecb-muted)
+}
+
+/* Sections */
+.ecb-section-title{
+    font-size:1.125rem;
+    margin:0 0 1rem;
+    color:var(--ecb-text)
+}
+.ecb-muted{
+    color:var(--ecb-muted);
+    font-size:.95rem
+}
+
+/* Grid */
+.ecb-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fill,minmax(160px,1fr));
+    gap:.75rem;
+    align-items:start;
+}
+
+/* Card */
+.ecb-card{
+    background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+    border:1px solid rgba(255,255,255,0.04);
+    border-radius:10px;
+    overflow:hidden;
+    transition:transform .18s ease, box-shadow .18s ease;
+    display:flex;
+    flex-direction:column;
+}
+.ecb-card{
+    background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+    border:1px solid rgba(255,255,255,0.04);
+    border-radius:8px;
+    overflow:hidden;
+    transition:transform .15s ease, box-shadow .15s ease;
+    display:flex;
+    flex-direction:column;
+    min-height: 100%;
+}
+.ecb-card:hover{
+    transform:translateY(-4px);
+    box-shadow:0 8px 20px rgba(0,0,0,0.38)
+}
+.ecb-cover{
+    width:100%;
+    height:auto;
+    display:block;
+    object-fit:cover;
+    aspect-ratio:3/4;
+    max-height:260px
+}
+.ecb-card-body{
+    padding:0.6rem 0.7rem 0.8rem;
+    display:flex;
+    flex-direction:column;
+    gap:.35rem
+}
+.ecb-title{
+    font-size:.95rem;
+    color:var(--ecb-text);
+    line-height:1.15
+}
+.ecb-author{
+    color:var(--ecb-muted);
+    font-size:.82rem
+}
+.ecb-meta{
+    display:flex;
+    gap:.45rem;
+    align-items:center;
+    margin-top:auto
+}
+.ecb-price{
+    font-weight:700;
+    color:var(--ecb-blue-400);
+    background:transparent;
+    font-size:.92rem
+}
+.ecb-badge{
+    background:rgba(0,0,0,0.12);
+    color:var(--ecb-muted);
+    padding:.14rem .45rem;
+    border-radius:999px;
+    font-size:.75rem
+}
+.ecb-new{
+    background: linear-gradient(90deg, var(--ecb-blue-600), var(--ecb-blue-400));
+    color: white
+}
+
+/* Keep books section separated from following sections */
+.ecb-products{padding-bottom:1.5rem}
+.ecb-about{
+    margin-top:1.5rem;
+    color:var(--ecb-text);
+    line-height:1.2;
+}
+
+/* Footer */
+.ecb-footer{
+    padding:1.25rem 0;
+    border-top:1px solid rgba(255,255,255,0.03);
+    margin-top:2rem
+}
+.ecb-footer-inner{
+    display:flex;
+    justify-content:space-between;
+    gap:1rem;
+    align-items:center
+}
+
+/* Responsive tweaks */
+@media (max-width:600px){
+    .ecb-header-row{
+        flex-direction:column;
+        align-items:flex-start;
+        gap:.5rem
+    }
+    .ecb-footer-inner{
+        flex-direction:column;
+        align-items:flex-start
+    }
+}
+
+

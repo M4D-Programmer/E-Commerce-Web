@@ -1,0 +1,138 @@
+{
+  "Book Title0": {
+    "link": "#",
+    "title": "Book Title",
+    "image": "https://picsum.photos/seed/book1/400/560",
+    "author": "A. Author",
+    "price": 14.99,
+    "badge": "Bestseller"
+  },
+  "Book Title1": {
+    "link": "#",
+    "title": "Time's Echo",
+    "image": "https://picsum.photos/seed/book2/400/560",
+    "author": "J. Reader",
+    "price": 18.5,
+    "badge": ""
+  },
+  "Book Title2": {
+    "link": "#",
+    "title": "Deep Maps",
+    "image": "https://picsum.photos/seed/book3/400/560",
+    "author": "C. Cartographer",
+    "price": 22.0,
+    "badge": "New"
+  },
+  "Book Title3": {
+    "link": "#",
+    "title": "Garden of Lines",
+    "image": "https://picsum.photos/seed/book4/400/560",
+    "author": "L. Poet",
+    "price": 9.99,
+    "badge": "Bestseller"
+  },
+  "Book Title4": {
+    "link": "#",
+    "title": "Byte-sized History",
+    "image": "https://picsum.photos/seed/book5/400/560",
+    "author": "D. Historian",
+    "price": 27.0,
+    "badge": ""
+  },
+  "Book Title5": {
+    "link": "#",
+    "title": "The Last Lantern",
+    "image": "https://picsum.photos/seed/book6/400/560",
+    "author": "R. Novelist",
+    "price": 12.75,
+    "badge": "New"
+  },
+  "Book Title6": {
+    "link": "#",
+    "title": "Voyage of Stars",
+    "image": "https://picsum.photos/seed/book7/400/560",
+    "author": "M. Skies",
+    "price": 16.25,
+    "badge": "Bestseller"
+  },
+  "Book Title7": {
+    "link": "#",
+    "title": "The Hidden Library",
+    "image": "https://picsum.photos/seed/book8/400/560",
+    "author": "S. Keeper",
+    "price": 13.5,
+    "badge": ""
+  },
+  "Book Title8": {
+    "link": "#",
+    "title": "Northbound",
+    "image": "https://picsum.photos/seed/book9/400/560",
+    "author": "T. Walker",
+    "price": 11.95,
+    "badge": "New"
+  },
+  "Book Title9": {
+    "link": "#",
+    "title": "Echoes of Autumn",
+    "image": "https://picsum.photos/seed/book10/400/560",
+    "author": "P. Rowan",
+    "price": 15.0,
+    "badge": "Bestseller"
+  },
+  "Book Title10": {
+    "link": "#",
+    "title": "Small Wonders",
+    "image": "https://picsum.photos/seed/book11/400/560",
+    "author": "E. Minor",
+    "price": 8.5,
+    "badge": ""
+  },
+  "Book Title11": {
+    "link": "#",
+    "title": "Fragments",
+    "image": "https://picsum.photos/seed/book12/400/560",
+    "author": "V. Teller",
+    "price": 19.99,
+    "badge": "New"
+  },
+  "Book Title12": {
+    "link": "#",
+    "title": "Paper Oceans",
+    "image": "https://picsum.photos/seed/book13/400/560",
+    "author": "K. Sail",
+    "price": 21.0,
+    "badge": "Bestseller"
+  },
+  "Book Title13": {
+    "link": "#",
+    "title": "Midnight Letters",
+    "image": "https://picsum.photos/seed/book14/400/560",
+    "author": "O. Night",
+    "price": 10.25,
+    "badge": ""
+  },
+  "Book Title14": {
+    "link": "#",
+    "title": "Threads",
+    "image": "https://picsum.photos/seed/book15/400/560",
+    "author": "R. Weaver",
+    "price": 13.0,
+    "badge": "New"
+  },
+  "Book Title15": {
+    "link": "#",
+    "title": "Glass Morning",
+    "image": "https://picsum.photos/seed/book16/400/560",
+    "author": "S. Dawn",
+    "price": 17.5,
+    "badge": "Bestseller"
+  },
+  "Book Title16": {
+    "link": "#",
+    "title": "Quiet Country",
+    "image": "https://picsum.photos/seed/book17/400/560",
+    "author": "G. Fields",
+    "price": 9.75,
+    "badge": ""
+  }
+}
